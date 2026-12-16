@@ -35,4 +35,4 @@ capabilities:
   - subagent_stop
   provides_middleware: []
   requires_env: []
-image: https://raw.githubusercontent.com/KeyArgo/hermes-aura/d57bd96a0052fa56e96d8198c916ace46e44568e/assets/catalog/banner.png
+image: https://raw.githubusercontent.com/KeyArgo/hermes-aura/049490188a8fa95c8d0d88b4d65b6af62123452f/assets/catalog/banner.png
