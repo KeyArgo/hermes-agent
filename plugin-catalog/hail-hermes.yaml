@@ -18,7 +18,7 @@ capabilities:
   provides_middleware: []
   requires_env: []
 title: Hail Hermes
-image: https://raw.githubusercontent.com/KeyArgo/hail-hermes/d64f83319728319c2a325d2255bc254870c66a12/assets/screenshots/01-talk.png
+image: https://raw.githubusercontent.com/KeyArgo/hail-hermes/5b41185476a2ec05479931c30122b81a77e94c17/assets/catalog/banner.png
 screenshots:
 - https://raw.githubusercontent.com/KeyArgo/hail-hermes/d64f83319728319c2a325d2255bc254870c66a12/assets/screenshots/01-talk.png
 - https://raw.githubusercontent.com/KeyArgo/hail-hermes/d64f83319728319c2a325d2255bc254870c66a12/assets/screenshots/02-sessions.png
