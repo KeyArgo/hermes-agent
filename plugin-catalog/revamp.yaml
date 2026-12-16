@@ -13,7 +13,7 @@ platforms:
 - linux
 - macos
 - windows
-image: https://raw.githubusercontent.com/KeyArgo/hermes-revamp/ba151786747978995799017316992def3fa96fe8/assets/catalog/banner.png
+image: https://raw.githubusercontent.com/KeyArgo/hermes-revamp/f536686ac9b14defc98c21560df9fb2d4bbd5bfe/assets/catalog/banner.png
 screenshots:
 - https://raw.githubusercontent.com/KeyArgo/hermes-revamp/ba151786747978995799017316992def3fa96fe8/assets/screenshots/full-player.png
 capabilities:
