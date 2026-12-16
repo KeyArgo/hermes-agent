@@ -32,4 +32,4 @@ capabilities:
   - on_skill_lifecycle
   provides_middleware: []
   requires_env: []
-image: https://raw.githubusercontent.com/KeyArgo/hermes-omniscience/e78ab9fc2ddc0347446629fe4c4faef024c8d0e6/assets/catalog/banner.png
+image: https://raw.githubusercontent.com/KeyArgo/hermes-omniscience/2b9d54bc3ab429edbbdaf947074e7327286d4e48/assets/catalog/banner.png
